@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "cinematic_intro",
+  "version": "${version}",
+  "name": "MC Cinematic Intro",
+  "description": "在你的游戏启动时播放动画",
+  "authors": [
+    "MKCL Team | kokop | LiXiaoHao"
+  ],
+  "contact": {
+    "homepage": "https://live.kokop.dpdns.org",
+    "sources": "https://github.com/kokop153/cinematic-intro",
+    "issues": "https://github.com/kokop153/cinematic-intro/issues",
+    "email": "mail@kokop.dpdns.org",
+  }
+,
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.guotengyu.intro.CinematicIntroClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "cinematic-intro.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
